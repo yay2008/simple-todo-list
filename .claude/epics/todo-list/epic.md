@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-03T04:46:42Z
 progress: 0%
 prd: .claude/prds/todo-list.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/yay2008/simple-todo-list/issues/1
 ---
 
 # Epic: todo-list
